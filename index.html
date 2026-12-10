@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102e2c">
+<title>فحص عرض الشقة</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23173331'/%3E%3Cpath d='M8 17l8-7 8 7v7h-5v-5h-6v5H8z' fill='%23c8e96a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap head">
+    <a class="brand" href="#top"><span class="mark">⌂</span> <span data-i18n="brand"></span></a>
+    <div class="head-end">
+      <span class="tag" data-i18n="tag"></span>
+      <button type="button" id="lang" class="lang" data-i18n="langSwitch"></button>
+    </div>
+  </div>
+</header>
+
+<main id="top" class="wrap">
+  <section class="hero">
+    <div>
+      <p class="eyebrow" data-i18n="eyebrow"></p>
+      <h1 data-i18n-html="heroTitle"></h1>
+      <p class="lead" data-i18n="lead"></p>
+    </div>
+    <aside class="hero-note">
+      <span data-i18n="noteTitle"></span>
+      <p data-i18n="noteBody"></p>
+    </aside>
+  </section>
+
+  <details class="guide card" id="guide" open>
+    <summary><span class="number" data-i18n="guideEyebrow"></span><h2 data-i18n="guideTitle"></h2><p data-i18n="guideIntro"></p></summary>
+    <div class="guide-body">
+      <ol class="steps">
+        <li data-i18n-html="step1"></li>
+        <li data-i18n-html="step2"></li>
+        <li data-i18n-html="step3"></li>
+        <li data-i18n-html="step4"></li>
+        <li data-i18n-html="step5"></li>
+        <li data-i18n-html="step6"></li>
+        <li data-i18n-html="step7"></li>
+      </ol>
+      <div class="guide-side">
+        <h3 data-i18n="verdictsTitle"></h3>
+        <ul class="verdicts">
+          <li><span class="verdict-label" data-i18n="verdict0"></span> <span data-i18n="verdict0Desc"></span></li>
+          <li><span class="verdict-label review" data-i18n="verdict1"></span> <span data-i18n="verdict1Desc"></span></li>
+          <li><span class="verdict-label out" data-i18n="verdict2"></span> <span data-i18n="verdict2Desc"></span></li>
+        </ul>
+        <h3 data-i18n="termsTitle"></h3>
+        <dl class="terms">
+          <dt data-i18n="m_diff"></dt><dd data-i18n="termDiff"></dd>
+          <dt data-i18n="m_avg"></dt><dd data-i18n="termAvg"></dd>
+          <dt data-i18n="termPeakName"></dt><dd data-i18n="termPeak"></dd>
+          <dt data-i18n="m_npv"></dt><dd data-i18n="termNpv"></dd>
+        </dl>
+        <div class="guide-actions">
+          <button type="button" id="example" class="add" data-i18n="tryExample"></button>
+          <button type="button" id="clear" class="ghost" data-i18n="clearForm"></button>
+        </div>
+      </div>
+    </div>
+  </details>
+
+  <div class="layout">
+    <form id="offer" novalidate>
+      <section class="card">
+        <div class="section-head"><span class="number">01</span><h2 data-i18n="s1Title"></h2><p data-i18n="s1Desc"></p></div>
+        <div class="grid">
+          <label><span data-i18n="f_project"></span><input name="project" data-i18n-ph="ph_project"></label>
+          <label><span data-i18n="f_developer"></span><input name="developer" data-i18n-ph="ph_developer"></label>
+          <label><span data-i18n="f_location"></span><input name="location" data-i18n-ph="ph_location"></label>
+          <label><span data-i18n="f_area"></span> <small data-i18n="sqm"></small><input name="area" type="number" inputmode="decimal" min="0" step="any" data-i18n-ph="ph_area"></label>
+          <label><span data-i18n="f_bedrooms"></span><input name="bedrooms" type="number" inputmode="numeric" min="0" step="1"></label>
+          <label><span data-i18n="f_finishing"></span><select name="finishing">
+            <option value="" data-i18n="opt_select"></option>
+            <option value="full" data-i18n="opt_full"></option>
+            <option value="semi" data-i18n="opt_semi"></option>
+            <option value="core" data-i18n="opt_core"></option>
+            <option value="other" data-i18n="opt_other"></option>
+          </select></label>
+          <label><span data-i18n="f_delivery"></span><input name="delivery" type="date"></label>
+          <label><span data-i18n="f_price"></span> <small data-i18n="egp"></small><input name="price" type="number" inputmode="decimal" min="0" step="any" data-i18n-ph="ph_price"></label>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="section-head"><span class="number">02</span><h2 data-i18n="s2Title"></h2><p data-i18n="s2Desc"></p></div>
+        <div class="grid">
+          <label><span data-i18n="f_down"></span> <small data-i18n="egp"></small><input name="down" type="number" inputmode="decimal" min="0" step="any"></label>
+          <label><span data-i18n="f_years"></span> <small data-i18n="yearsUnit"></small><input name="years" type="number" inputmode="numeric" min="1" max="30" step="1" value="12"></label>
+          <label><span data-i18n="f_start"></span><input name="start" type="date"></label>
+          <label><span data-i18n="f_plan"></span><select name="plan">
+            <option value="fixed" data-i18n="plan_fixed"></option>
+            <option value="progressive" data-i18n="plan_progressive"></option>
+            <option value="custom" data-i18n="plan_custom"></option>
+          </select></label>
+          <label id="frequencyLabel"><span data-i18n="f_frequency"></span><select name="frequency">
+            <option value="1" data-i18n="freq_monthly"></option>
+            <option value="3" data-i18n="freq_quarterly"></option>
+          </select></label>
+          <label id="amountLabel"><span id="amountText"></span> <small data-i18n="egp"></small><input name="amount" type="number" inputmode="decimal" min="0" step="any"></label>
+          <label class="progressive hidden"><span data-i18n="f_growth"></span> <small>%</small><input name="growth" type="number" inputmode="decimal" min="0" step="any"></label>
+          <label class="progressive hidden"><span data-i18n="f_cap"></span> <small data-i18n="egp"></small><input name="cap" type="number" inputmode="decimal" min="0" step="any"></label>
+        </div>
+        <div id="custom" class="hidden">
+          <p class="hint" data-i18n="customHint"></p>
+          <label><span data-i18n="f_customAmounts"></span><textarea name="customAmounts" rows="4" dir="ltr" placeholder="20000&#10;23000&#10;26450"></textarea></label>
+        </div>
+        <div class="subhead"><div><h3 data-i18n="downRowsTitle"></h3><p data-i18n="downRowsDesc"></p></div><button type="button" class="add" data-add="downRows" data-i18n="addSplit"></button></div>
+        <div id="downRows" class="rows"></div>
+        <div class="subhead"><div><h3 data-i18n="extraRowsTitle"></h3><p data-i18n="extraRowsDesc"></p></div><button type="button" class="add" data-add="extraRows" data-i18n="addPayment"></button></div>
+        <div id="extraRows" class="rows"></div>
+      </section>
+
+      <section class="card">
+        <div class="section-head"><span class="number">03</span><h2 data-i18n="s3Title"></h2><p data-i18n="s3Desc"></p></div>
+        <div class="grid">
+          <label><span data-i18n="f_maintenance"></span> <small data-i18n="egp"></small><input name="maintenance" type="number" inputmode="decimal" min="0" step="any"></label>
+          <label><span data-i18n="f_finishCost"></span> <small data-i18n="egp"></small><input name="finishCost" type="number" inputmode="decimal" min="0" step="any"></label>
+          <label><span data-i18n="f_fees"></span> <small data-i18n="egp"></small><input name="fees" type="number" inputmode="decimal" min="0" step="any"></label>
+          <label><span data-i18n="f_costDate"></span><input name="costDate" type="date"></label>
+        </div>
+        <div class="subhead"><div><h3 data-i18n="maintRowsTitle"></h3><p data-i18n="maintRowsDesc"></p></div><button type="button" class="add" data-add="maintenanceRows" data-i18n="addPayment"></button></div>
+        <div id="maintenanceRows" class="rows"></div>
+      </section>
+
+      <button class="calculate" type="submit"><span data-i18n="calculate"></span> <span class="arrow">↗</span></button>
+      <p class="privacy" data-i18n="privacy"></p>
+    </form>
+
+    <aside class="result-column">
+      <div class="result card" id="results" aria-live="polite">
+        <p class="eyebrow" data-i18n="resultEyebrow"></p>
+        <div id="empty">
+          <h2 data-i18n-html="emptyTitle"></h2>
+          <p data-i18n="emptyDesc"></p>
+          <div class="empty-art"><span data-i18n="egp"></span><strong>↗</strong></div>
+        </div>
+        <div id="output" class="hidden">
+          <div id="verdict"></div>
+          <div id="metrics" class="metrics"></div>
+          <h3 data-i18n="reasonsTitle"></h3>
+          <ul id="reasons"></ul>
+          <h3 data-i18n="missingTitle"></h3>
+          <ul id="missing"></ul>
+          <details><summary data-i18n="scheduleTitle"></summary><div id="schedule"></div></details>
+          <p class="fine" data-i18n="fine"></p>
+          <button type="button" id="share" class="share" data-i18n="share"></button>
+          <p id="copyStatus" role="status"></p>
+        </div>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="wrap"><span data-i18n="brand"></span><span class="footer-note" data-i18n="footer"></span></footer>
+<script src="app.js"></script>
+</body>
+</html>
