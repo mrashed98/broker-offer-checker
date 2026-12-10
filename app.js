@@ -483,4 +483,6 @@ $('#example').onclick = () => {
   form.requestSubmit();
 };
 
+// Guide starts open on desktop, collapsed on phones (same breakpoint as the CSS).
+$('#guide').open = matchMedia('(min-width: 761px)').matches;
 applyLang();
